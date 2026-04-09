@@ -1,4 +1,5 @@
 firstly run this commands in terminal
+
 -pip install transformers
 -pip install tiktoken
 
